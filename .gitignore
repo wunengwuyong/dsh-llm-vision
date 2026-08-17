@@ -1,0 +1,13 @@
+# Build output (tsdown / tsc)
+lib/
+*.tsbuildinfo
+
+# Dependencies
+node_modules/
+
+# Test tooling caches
+.vite/
+coverage/
+
+# Logs
+*.log
